@@ -4,6 +4,9 @@ AI Repo Radar is a single page web app for keeping up with AI projects on GitHub
 
 Try it at https://jimliddle.github.io/ai-repo-radar/
 
+<img width="241" height="369" alt="image" src="https://github.com/user-attachments/assets/842cdcc1-ae15-4631-914b-09a7e1885017" />
+
+
 ## What it does
 
 The app has five tabs:
