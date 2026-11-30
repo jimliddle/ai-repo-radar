@@ -1,6 +1,6 @@
 # AI Repo Radar
 
-AI Repo Radar is a single-page web app for keeping up with AI projects on GitHub. It lists new and popular AI repositories, looks for the ones that are doing something genuinely different, and lets you ask Gemini questions about any of them. Everything runs in your browser from one HTML file, with no server and no build step.
+AI Repo Radar is a single page web app for keeping up with AI projects on GitHub. It lists new and popular AI repositories, looks for the ones that are doing something genuinely different, and lets you ask Gemini questions about any of them (your key required). As with a lot of my projects, everything runs in your browser from one HTML file, with no server and no build step.
 
 Try it at https://jimliddle.github.io/ai-repo-radar/
 
